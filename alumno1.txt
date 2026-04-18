@@ -1,0 +1,3 @@
+Nombre: David Laime
+Residencia: Lima
+Edad: 32
